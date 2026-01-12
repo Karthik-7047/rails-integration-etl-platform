@@ -1,0 +1,4 @@
+customer_id,customer_name,amount,currency
+101,Alice,100,USD
+102,Bob,250,USD
+103,Charlie,175,USD
