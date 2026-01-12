@@ -5,7 +5,11 @@ module Uploads
     end
 
     def call
-      Csv::Parser.new(@upload).call
+      rows = Csv::Parser.new(@upload).call
+
+      rows.map do |row|
+        Transformers::RowTransformer.new(row).call
+      end
     end
   end
 end
