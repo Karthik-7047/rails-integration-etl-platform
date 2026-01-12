@@ -18,6 +18,10 @@ default: &default
   # For details on connection pooling, see Rails configuration guide
   # https://guides.rubyonrails.org/configuring.html#database-pooling
   pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  username: postgres
+  password: Kmit123$
+  host: 127.0.0.1
+  port: 5432
 
 development:
   <<: *default
@@ -82,3 +86,4 @@ production:
   database: rails_integration_etl_platform_production
   username: rails_integration_etl_platform
   password: <%= ENV["RAILS_INTEGRATION_ETL_PLATFORM_DATABASE_PASSWORD"] %>
+
